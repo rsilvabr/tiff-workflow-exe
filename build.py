@@ -26,12 +26,14 @@ import zipfile
 from pathlib import Path
 
 # --- settings --------------------------------------------------------------
-TIFFWORKFLOW_TAG = "v3.3.0"
+TIFFWORKFLOW_TAG = "v3.4.0"
 # Package revision for this tiff-workflow tag: v2.7.2 + 1 -> release "v2.7.2-exe1".
 PACKAGE_REVISION = 1
 TOOLS = {
-    "exiftool": ("https://sourceforge.net/projects/exiftool/files/"
-                 "exiftool-13.59_64.zip/download",
+    # SourceForge keeps only the newer ExifTool releases: 13.59 comes from
+    # the Internet Archive's copy of exiftool.org, the same file (SHA-256).
+    "exiftool": ("https://web.archive.org/web/20260529235244id_/"
+                 "https://exiftool.org/exiftool-13.59_64.zip",
                  "44b512b25af500724ba579d0a53c8fc5851628b692dd5e5d94ae4a15c2cba9ec"),
     "imagemagick": ("https://github.com/ImageMagick/ImageMagick/releases/download/"
                     "7.1.2-27/ImageMagick-7.1.2-27-portable-Q16-HDRI-x64.7z",

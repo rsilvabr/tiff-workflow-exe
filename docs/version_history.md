@@ -6,7 +6,8 @@ itself is in [its changelog](https://github.com/rsilvabr/tiff-workflow/blob/mast
 
 | Version | Date | tiff-workflow | Highlights |
 |---------|------|---------------|------------|
-| **[v3.3.0-exe1](#v330-exe1)** | 2026-11-27 | v3.3.0 | The wizard shows every setting on one review screen; `--zip-level` for faster compression; a mode-8 preset may run unattended once allowed; a killed run cleans up after itself |
+| **[v3.4.0-exe1](#v340-exe1)** | 2026-12-22 | v3.4.0 | Every rewrite checked tag by tag; a backup is deleted only when its copy is proven complete; Ctrl+C safe at any moment; Diagnose many times faster |
+| [v3.3.0-exe1](#v330-exe1) | 2026-11-27 | v3.3.0 | The wizard shows every setting on one review screen; `--zip-level` for faster compression; a mode-8 preset may run unattended once allowed; a killed run cleans up after itself |
 | [v3.2.1-exe1](#v321-exe1) | 2026-11-27 | v3.2.1 | Checked on every Python from 3.9 to 3.15; nothing changes in the program, which runs Python 3.12 |
 | [v3.2.0-exe1](#v320-exe1) | 2026-11-15 | v3.2.0 | Capture One exports about 10 % smaller with the same pixels (`--recompress-zip`, `--include-folders`, `--zip-predictor auto`); a compressed file keeps its original's date; IPTC times keep the zone the photo had |
 | [v3.1.1-exe1](#v311-exe1) | 2026-11-15 | v3.1.1 | Faster and lighter on the disk, the same files; thumbnails about twice as fast; Diagnose works in memory and recognizes padded black-and-white scans with IR; the originals it keeps are left alone |
@@ -21,6 +22,23 @@ itself is in [its changelog](https://github.com/rsilvabr/tiff-workflow/blob/mast
 | [v2.7.2-exe1](#v272-exe1) | 2026-10-25 | v2.7.2 | First package |
 
 ---
+
+## v3.4.0-exe1
+
+*2026-12-22*
+
+- Packages tiff-workflow
+  [v3.4.0](https://github.com/rsilvabr/tiff-workflow/releases/tag/v3.4.0): every rewritten TIFF
+  is compared with its original tag by tag, on every page, and a kind of TIFF that would be
+  written wrong is skipped with the reason; Delete OLD_TIFFs deletes a backup only when its copy
+  is proven complete; Ctrl+C is safe at any moment; Diagnose is many times faster; `copy-exif`
+  leaves a TIFF's own IPTC as it is when the JPEG brings none.
+- The same command line, presets and settings as v3.3.0-exe1. A few options behave differently:
+  see "Upgrading" in
+  [tiff-workflow's release notes](https://github.com/rsilvabr/tiff-workflow/releases/tag/v3.4.0).
+- The same tools (ExifTool 13.59, ImageMagick 7.1.2-27). `build.py` downloads ExifTool 13.59 from
+  the Internet Archive's copy of exiftool.org, because SourceForge keeps only newer versions; the
+  file is the same (SHA-256 checked).
 
 ## v3.3.0-exe1
 
