@@ -40,8 +40,8 @@ ExifTool 13.59 · ImageMagick 7.1.2-27 (Q16-HDRI) ·
 
 tiff-workflow recompresses TIFF archives losslessly to ZIP/Deflate, copies
 EXIF from the camera JPEG into Fuji S3/S5 Pro TIFFs, finds 16-bit TIFFs that
-are really 8-bit, and makes sRGB thumbnails, with a pixel check before any
-original is replaced. Everything it does is described in its own
+are really 8-bit, and makes sRGB thumbnails, with a pixel check before a
+compressed copy replaces an original. Everything it does is described in its own
 [README](https://github.com/rsilvabr/tiff-workflow#readme) and documentation;
 this repository only packages it:
 
@@ -157,7 +157,7 @@ tiff-workflow describes that edition, and what changed with v3.0.0, in
 | Logs | `Logs\` in the folder the program was started from: the program folder when you double-click, the terminal's folder from a command line, the task's *Start in* folder from Task Scheduler (exactly like the Python version) |
 | Manifests the wizard creates | `scripts\manifests\` inside the program folder (next to `convert_tiff.py`, as in the Python version). A manifest you wrote yourself can live anywhere |
 | A copy of ExifTool | `%LOCALAPPDATA%\tiff-workflow\exiftool-13.59`, only when the program folder's name is outside the Windows ANSI code page (Japanese, Cyrillic, ...) on a drive without 8.3 short names: ExifTool cannot start from such a folder |
-| Temporary files | `%TEMP%`, or the staging folder you choose in the wizard |
+| Temporary files | Next to the file they become (beside your photos, when these are replaced), under a temporary name, until each file is finished; in the staging folder, when you choose one; small ones in `%TEMP%`. Mode 8 without a staging folder uses a folder `_cs8_...` inside the input folder (in `%TEMP%` for several input folders). Restore and Delete OLD_TIFFs can make a hidden folder `magick_alias_...` in the drive's root while they work, for photos with `[ ]` or `{ }` in the name |
 
 Nothing goes to the Windows registry.
 
