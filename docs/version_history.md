@@ -6,7 +6,8 @@ itself is in [its changelog](https://github.com/rsilvabr/tiff-workflow/blob/mast
 
 | Version | Date | tiff-workflow | Highlights |
 |---------|------|---------------|------------|
-| **[v3.4.0-exe1](#v340-exe1)** | 2026-12-22 | v3.4.0 | Every rewrite checked tag by tag; a backup is deleted only when its copy is proven complete; Ctrl+C safe at any moment; Diagnose many times faster |
+| **[v3.4.1-exe1](#v341-exe1)** | 2026-12-23 | v3.4.1 | `copy-exif` reviewed from end to end: the camera's exact values, the TIFF's own tags kept, a photo replaced only by a checked copy |
+| [v3.4.0-exe1](#v340-exe1) | 2026-12-22 | v3.4.0 | Every rewrite checked tag by tag; a backup is deleted only when its copy is proven complete; Ctrl+C safe at any moment; Diagnose many times faster |
 | [v3.3.0-exe1](#v330-exe1) | 2026-11-27 | v3.3.0 | The wizard shows every setting on one review screen; `--zip-level` for faster compression; a mode-8 preset may run unattended once allowed; a killed run cleans up after itself |
 | [v3.2.1-exe1](#v321-exe1) | 2026-11-27 | v3.2.1 | Checked on every Python from 3.9 to 3.15; nothing changes in the program, which runs Python 3.12 |
 | [v3.2.0-exe1](#v320-exe1) | 2026-11-15 | v3.2.0 | Capture One exports about 10 % smaller with the same pixels (`--recompress-zip`, `--include-folders`, `--zip-predictor auto`); a compressed file keeps its original's date; IPTC times keep the zone the photo had |
@@ -22,6 +23,18 @@ itself is in [its changelog](https://github.com/rsilvabr/tiff-workflow/blob/mast
 | [v2.7.2-exe1](#v272-exe1) | 2026-10-25 | v2.7.2 | First package |
 
 ---
+
+## v3.4.1-exe1
+
+*2026-12-23*
+
+- Packages tiff-workflow
+  [v3.4.1](https://github.com/rsilvabr/tiff-workflow/releases/tag/v3.4.1): `copy-exif` was
+  reviewed from end to end. The camera's values arrive exactly, the TIFF keeps its own copyright,
+  comment and colour tags, captions and keywords of an edited JPEG come only where the TIFF has
+  none, and a photo is replaced only by a copy that was checked.
+- The other commands write the same files as v3.4.0-exe1. The same command line, presets, settings
+  and tools (ExifTool 13.59, ImageMagick 7.1.2-27).
 
 ## v3.4.0-exe1
 
